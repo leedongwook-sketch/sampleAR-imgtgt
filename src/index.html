@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Image Targets</title>
+  <meta itemprop="name" content="Image Targets">
+  <meta name="twitter:title" content="Image Targets">
+  <meta property="og:title" content="Image Targets">
+  <meta property="og:site_name" content="Image Targets">
+  <meta name="description" content="This project demonstrates how to use Image Targets to anchor virtual content to images in the real world.">
+  <meta itemprop="description" content="This project demonstrates how to use Image Targets to anchor virtual content to images in the real world.">
+  <meta property="og:description" content="This project demonstrates how to use Image Targets to anchor virtual content to images in the real world.">
+  <meta name="twitter:description" content="This project demonstrates how to use Image Targets to anchor virtual content to images in the real world.">
+  <script crossorigin="anonymous" src="./external/runtime/runtime.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@8thwall/engine-binary@1/dist/xr.js" async crossorigin="anonymous" data-preload-chunks="slam"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@8thwall/landing-page@1/dist/landing-page.js" crossorigin="anonymous"></script>
+  <meta property="og:image" content="https://8thwall.org/studio-image-targets-example/assets/preview.png">
+  <style>
+    #loading-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      background: #0f0e1a;
+      color: #ffffff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    #loading-overlay .spinner {
+      width: 46px;
+      height: 46px;
+      border: 4px solid rgba(255, 255, 255, 0.22);
+      border-top-color: #ffffff;
+      border-radius: 50%;
+      animation: lo-spin 0.9s linear infinite;
+    }
+    #loading-overlay .txt {
+      font-size: 16px;
+      letter-spacing: 0.02em;
+      opacity: 0.9;
+    }
+    @keyframes lo-spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+
+<body>
+<div id="loading-overlay">
+  <div class="spinner"></div>
+  <div class="txt">로딩 중...</div>
+</div>
+<script src="bundle.js"></script>
+
+</body>
+
+</html>

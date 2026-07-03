@@ -1,0 +1,22 @@
+{
+  "imagePath": "image-targets/spiderman_luminance.jpg",
+  "resources": {
+    "originalImage": "spiderman_original.jpg",
+    "croppedImage": "spiderman_cropped.jpg",
+    "thumbnailImage": "spiderman_thumbnail.jpg",
+    "luminanceImage": "spiderman_luminance.jpg"
+  },
+  "name": "spiderman",
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 0,
+    "width": 1280,
+    "height": 720,
+    "isRotated": false,
+    "originalWidth": 1280,
+    "originalHeight": 720
+  },
+  "loadAutomatically": true,
+  "metadata": null
+}

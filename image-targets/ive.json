@@ -1,0 +1,22 @@
+{
+  "imagePath": "image-targets/ive_luminance.jpg",
+  "resources": {
+    "originalImage": "ive_original.jpg",
+    "croppedImage": "ive_cropped.jpg",
+    "thumbnailImage": "ive_thumbnail.jpg",
+    "luminanceImage": "ive_luminance.jpg"
+  },
+  "name": "ive",
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 340,
+    "width": 600,
+    "height": 720,
+    "isRotated": false,
+    "originalWidth": 1280,
+    "originalHeight": 720
+  },
+  "loadAutomatically": true,
+  "metadata": null
+}

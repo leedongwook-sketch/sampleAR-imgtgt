@@ -1,0 +1,241 @@
+{
+  "objects": {
+    "10000000-0000-4000-8000-000000000001": {
+      "id": "10000000-0000-4000-8000-000000000001",
+      "position": [
+        0,
+        2,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "10000000-0000-4000-8000-000000000000",
+      "components": {},
+      "name": "Camera",
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "xrCameraType": "world",
+          "phone": "AR",
+          "desktop": "3D",
+          "headset": "AR"
+        }
+      }
+    },
+    "10000000-0000-4000-8000-000000000002": {
+      "id": "10000000-0000-4000-8000-000000000002",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "10000000-0000-4000-8000-000000000000",
+      "components": {},
+      "light": {
+        "type": "ambient"
+      },
+      "name": "Ambient Light"
+    },
+    "10000000-0000-4000-8000-000000000003": {
+      "id": "10000000-0000-4000-8000-000000000003",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "10000000-0000-4000-8000-000000000000",
+      "components": {
+        "10000000-0000-4000-8000-000000000005": {
+          "id": "10000000-0000-4000-8000-000000000005",
+          "name": "Play Video On Image",
+          "parameters": {
+            "videoPlayer": {
+              "type": "entity",
+              "id": "10000000-0000-4000-8000-000000000004"
+            },
+            "imageTargetName": "ive"
+          }
+        }
+      },
+      "name": "IVE Target",
+      "imageTarget": {
+        "name": "ive"
+      }
+    },
+    "10000000-0000-4000-8000-000000000004": {
+      "id": "10000000-0000-4000-8000-000000000004",
+      "position": [
+        0,
+        0,
+        0.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 0.313,
+        "height": 0.56
+      },
+      "material": {
+        "type": "unlit",
+        "color": "#FFFFFF",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/ive.mp4"
+        }
+      },
+      "parentId": "10000000-0000-4000-8000-000000000003",
+      "components": {},
+      "name": "Video Player",
+      "videoControls": {
+        "paused": true,
+        "loop": true,
+        "positional": true
+      }
+    },
+    "20000000-0000-4000-8000-000000000003": {
+      "id": "20000000-0000-4000-8000-000000000003",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": null,
+      "material": null,
+      "parentId": "10000000-0000-4000-8000-000000000000",
+      "components": {
+        "20000000-0000-4000-8000-000000000005": {
+          "id": "20000000-0000-4000-8000-000000000005",
+          "name": "Play Video On Image",
+          "parameters": {
+            "videoPlayer": {
+              "type": "entity",
+              "id": "20000000-0000-4000-8000-000000000004"
+            },
+            "imageTargetName": "spiderman"
+          }
+        }
+      },
+      "name": "Spiderman Target",
+      "imageTarget": {
+        "name": "spiderman"
+      }
+    },
+    "20000000-0000-4000-8000-000000000004": {
+      "id": "20000000-0000-4000-8000-000000000004",
+      "position": [
+        0,
+        0,
+        0.01
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 0.3150,
+        "height": 0.57
+      },
+      "material": {
+        "type": "unlit",
+        "color": "#FFFFFF",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/spiderman.mp4"
+        }
+      },
+      "parentId": "20000000-0000-4000-8000-000000000003",
+      "components": {},
+      "name": "Video Player (Spiderman)",
+      "videoControls": {
+        "paused": true,
+        "loop": true,
+        "positional": true
+      }
+    }
+  },
+  "spaces": {
+    "10000000-0000-4000-8000-000000000000": {
+      "id": "10000000-0000-4000-8000-000000000000",
+      "name": "sample",
+      "activeCamera": "10000000-0000-4000-8000-000000000001",
+      "reflections": {
+        "type": "url",
+        "url": "https://cdn.8thwall.com/web/assets/envmap/basic_env_map-m9hqpneh.jpg"
+      }
+    }
+  },
+  "entrySpaceId": "10000000-0000-4000-8000-000000000000",
+  "runtimeVersion": {
+    "type": "version",
+    "level": "major",
+    "major": 2,
+    "minor": 0,
+    "patch": 0
+  }
+}
